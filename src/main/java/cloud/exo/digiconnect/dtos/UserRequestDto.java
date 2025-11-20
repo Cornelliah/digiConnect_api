@@ -1,0 +1,15 @@
+package cloud.exo.digiconnect.dtos;
+
+import lombok.Data;
+
+@Data
+public class UserRequestDto {
+	private Long id;
+	private String firstname;
+	private String lastname;
+	private String email;
+	private String password;
+	
+	
+
+}
